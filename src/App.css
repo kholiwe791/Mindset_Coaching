@@ -1,0 +1,182 @@
+/* Base */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #ffffff;
+  color: #0f2a44;
+  line-height: 1.6;
+}
+
+/* Section spacing */
+section {
+  padding: 80px 10%;
+}
+
+/* Headings */
+h1, h2, h3 {
+  margin: 0 0 20px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #0f2a44;
+}
+
+/* Hero Section */
+.hero {
+  background: #0f2a44;
+  color: white;
+  text-align: center;
+  padding: 100px 10%;
+}
+
+.hero p {
+  max-width: 800px;
+  margin: 20px auto;
+}
+
+/* Values text */
+.values span {
+  margin: 0 8px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* Yellow information bar (from document) */
+.highlight-bar {
+  background: #f2c94c;
+  text-align: center;
+  padding: 15px;
+  font-weight: bold;
+  color: #0f2a44;
+}
+
+/* Red contact band */
+.red-band {
+  background: #b30000;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+.red-band a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Cards */
+.card {
+  background: white;
+  padding: 24px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+/* Services grid */
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Packages */
+.packages-section {
+  background: #f7f7f7;
+}
+
+/* Buttons */
+.btn {
+  background: #b30000;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+/* CTA Section */
+.cta {
+  background: #0f2a44;
+  color: white;
+  text-align: center;
+}
+
+.cta .values span {
+  margin: 0 6px;
+}
+/* ===== Brand Colors =====
+   Navy: #0f2a44
+   Red: #b30000
+   Yellow: #f2c94c
+*/
+
+/* Contact Page */
+.contact-page {
+  font-family: Arial, sans-serif;
+  color: #0f2a44;
+}
+
+/* Hero Section */
+.contact-hero {
+  background: #0f2a44;
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.contact-hero h1 {
+  margin-bottom: 10px;
+}
+
+/* Contact Info */
+.contact-info {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 50px 20px;
+  flex-wrap: wrap;
+}
+
+.contact-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 10px;
+  width: 280px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  border-top: 4px solid #b30000;
+}
+
+/* Bank Section */
+.bank-section {
+  background: #f7f7f7;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.bank-card {
+  background: white;
+  max-width: 500px;
+  margin: auto;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+/* Values Footer */
+.contact-values {
+  background: #b30000;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
